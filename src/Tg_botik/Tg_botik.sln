@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tg_botik", "Tg_botik.csproj", "{A0DDC9E2-818E-49F4-AD46-E62AD4D10A48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0DDC9E2-818E-49F4-AD46-E62AD4D10A48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0DDC9E2-818E-49F4-AD46-E62AD4D10A48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0DDC9E2-818E-49F4-AD46-E62AD4D10A48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0DDC9E2-818E-49F4-AD46-E62AD4D10A48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61DF2549-7469-417E-B9FE-96ECA24674E8}
+	EndGlobalSection
+EndGlobal
